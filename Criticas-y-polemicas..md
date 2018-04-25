@@ -1,4 +1,4 @@
-# Criticas y polemicas
+
 
 Apple ha sido criticada por su ingeniería fiscal en varios países con el afán de evadir impuestos. También se la han criticado sus prácticas contra el medio ambiente y la explotacion laboral que sufren los empleados de las empresas que Apple tiene subcontratadas en Asia.
 
